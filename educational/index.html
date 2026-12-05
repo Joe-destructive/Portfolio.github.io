@@ -357,6 +357,7 @@ body::after{will-change:transform}
 
 .rw{position:relative;display:flex;justify-content:center;max-width:100%}
 .rw img{aspect-ratio:951/1433;height:auto;transition:opacity .35s}
+.rw img{width:min(100%,calc(78vh*951/1433))}
 .rw.ld img{opacity:0}
 .rw .ldl{position:absolute;inset:0;display:none;align-items:center;justify-content:center;border-radius:16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-align:center;padding:0 16px;background:linear-gradient(105deg,#1d1511 30%,#3a2419 50%,#1d1511 70%) 0 0/250% 100%;border:1px solid var(--line-2);animation:shim 1.4s linear infinite;pointer-events:none}
 .rw.ld .ldl{display:flex}
