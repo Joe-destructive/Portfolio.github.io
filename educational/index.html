@@ -857,13 +857,13 @@ var cool=0;
 function tabGag(){var now=Date.now();if(now-cool<15000)return;cool=now;setTimeout(function(){if(window.__skelGag)window.__skelGag()},700)}
 document.querySelectorAll('[data-go],#pprev,#pnext,#pdots i').forEach(function(el){el.addEventListener('click',tabGag)});
 var st=document.querySelector('.stage');
-if(st){st.setAttribute('role','button');st.setAttribute('tabindex','0');st.setAttribute('aria-label','Skeleton. Activate to wake the runaway knee.');
+if(st){st.setAttribute('role','button');st.setAttribute('tabindex','0');st.setAttribute('aria-label','Joey the skeleton. Activate to wake the runaway knee.');
 st.addEventListener('click',function(){if(window.__skelGag)window.__skelGag()});
 st.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();if(window.__skelGag)window.__skelGag()}})}
 var mc=document.getElementById('mascot');
 if(mc){
   mc.setAttribute('role','button');mc.setAttribute('tabindex','0');
-  mc.setAttribute('aria-label','Skeleton. Activate to wake the runaway knee.');
+  mc.setAttribute('aria-label','Joey the skeleton. Activate to wake the runaway knee.');
   mc.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();if(window.__skelGag)window.__skelGag()}})
 }
 })();
