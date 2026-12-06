@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Youssef Ramy Boktor | Educational content people enjoy</title>
-<meta name="description" content="I turn heavy scientific content into things people enjoy. Interactive pages, comics and apps by Youssef Ramy Boktor.">
+<title>Youssef Ramy Boktor | Design and teaching portfolio</title>
+<meta name="description" content="Interactive pages, study comics and quiz apps by Youssef Ramy Boktor. Design work for clients, teaching work for students, all built by one person.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315100E'/%3E%3Cpath fill='%23FF7A4D' d='M16 4.5c5.7 0 9.6 3.7 9.6 8.9 0 3.2-1.4 5.1-3.1 6.4v3.3c0 1.5-1.2 2.4-2.6 2.4h-.6v-2.1h-1.9v2.1h-2.8v-2.1H12.7v2.1h-.6c-1.4 0-2.6-.9-2.6-2.4v-3.3c-1.7-1.3-3.1-3.2-3.1-6.4 0-5.2 3.9-8.9 9.6-8.9z'/%3E%3Cellipse cx='11.9' cy='13.4' rx='2.9' ry='3.3' fill='%2315100E'/%3E%3Cellipse cx='20.1' cy='13.4' rx='2.9' ry='3.3' fill='%2315100E'/%3E%3Cpath fill='%2315100E' d='M16 17.6l1.5 2.8h-3z'/%3E%3C/svg%3E" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;600;700&display=swap"></noscript>
@@ -366,19 +366,43 @@ body::after{will-change:transform}
 #th button img{opacity:0;transition:opacity .3s}
 #th button.in img{opacity:1}
 @media(prefers-reduced-motion:reduce){.rw .ldl{animation:none}}
+
+/* design work */
+.svc{position:relative;margin:clamp(30px,6vw,52px) 0 0;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,40px);background:radial-gradient(560px 360px at 88% -10%,rgba(255,122,77,.2),transparent 70%),var(--glass);box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 40px 80px -46px rgba(0,0,0,.9)}
+.svc h2{margin:14px 0 10px}
+.svc .big{margin:0 0 10px;max-width:44ch}
+.svcp{margin:0 0 clamp(18px,3vw,26px);font-size:15px;color:var(--muted);max-width:52ch}
+.svcg{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,1.6vw,16px);margin:0 0 clamp(22px,4vw,32px)}
+.svcs{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .4s var(--ease),border-color .3s}
+.svcs img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:#1d1511}
+.svcs b{display:block;font:700 14.5px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:-.01em;padding:12px 13px 3px}
+.svcs span{display:block;font-size:12.5px;line-height:1.45;color:var(--muted);padding:0 13px 14px}
+a.svcs:hover{border-color:var(--line-2);transform:translateY(-4px)}
+.svc2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,3vw,34px);margin:0 0 clamp(22px,3.6vw,30px)}
+.svc h3{font:700 17px/1.2 'Bricolage Grotesque',sans-serif;letter-spacing:-.015em;margin:0 0 12px}
+.svcl{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.svcl li{position:relative;padding-left:19px;font-size:15px;color:#FFF6EE}
+.svcl li::before{content:"";position:absolute;left:1px;top:.58em;width:7px;height:7px;border-radius:99px;background:var(--accent)}
+.svcn{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:11px}
+.svcn li{position:relative;padding-left:36px;font-size:15px;color:#FFF6EE;counter-increment:s}
+.svcn li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;font:700 12px 'DM Sans',sans-serif;color:var(--accent-3);border:1px solid var(--line-2);background:var(--accent-soft);border-radius:99px;padding:3px 7px}
+.svcc{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:clamp(16px,3vw,22px);border-top:1px solid var(--line)}
+.svcc .fine{margin:0;font-size:13.5px;color:var(--muted)}
+@media(max-width:640px){.svc2{grid-template-columns:1fr}.svcg{grid-template-columns:1fr}}
+@media(max-width:560px){.top div{flex-wrap:wrap;row-gap:4px;padding:9px 24px}.top .lk{width:100%;justify-content:space-between;gap:6px}}
 </style><link rel="preload" as="image" href="img/me.png" fetchpriority="high"></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="ng" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#9A85FF"/><stop offset=".6" stop-color="#5B3DF5"/><stop offset="1" stop-color="#4128C9"/></radialGradient></defs></svg>
-<div class="top"><div><b>Youssef Ramy Boktor</b><span class="lk"><a href="#p1" data-go="0">About</a><a href="#p2" data-go="1">Projects</a><a href="#p3" data-go="2">Contact</a></span></div></div>
+<div class="top"><div><b>Youssef Ramy Boktor</b><span class="lk"><a href="#p1" data-go="0">About</a><a href="#p2" data-go="1">Work</a><a href="#svc" id="nvs">Design</a><a href="#p3" data-go="2">Contact</a></span></div></div>
 <div class="wrap">
 <div class="pg on" id="pg1"><figure class="qt"><blockquote>&ldquo;Tell me and I forget, teach me and I may remember, involve me and I learn.&rdquo;</blockquote><figcaption>Attributed to Benjamin Franklin</figcaption></figure>
 <section class="about" id="about"><div class="ab"><div class="pw"><i class="gl" aria-hidden="true"></i><img class="pp" src="img/me.png" alt="" width="170" height="225" fetchpriority="high" decoding="async"><canvas id="pc" aria-label="Interactive particle portrait of Youssef Ramy Boktor" role="img"></canvas></div>
-<div class="at"><span class="tg">ABOUT</span><h2>Youssef Ramy Boktor</h2><p class="big">Interactive pages, study comics and quiz apps, built to make heavy science feel lighter.</p><div class="mk"><span>Interactive pages</span><span>Study comics</span><span>Quiz apps</span></div><p class="for">Made for teachers, students and anyone whose content deserves to be engaging. Physical Therapy student at Benha University.</p>
+<div class="at"><span class="tg">ABOUT</span><h2>Youssef Ramy Boktor</h2><p class="big">Interactive pages, study comics and quiz apps, built to make heavy science feel lighter.</p><div class="mk"><span>Interactive pages</span><span>Study comics</span><span>Quiz apps</span></div><p class="for">Made for teachers, students and anyone whose content deserves to be engaging.</p>
 <div class="tgl" role="group" aria-label="Portrait style"><button type="button" data-m="ascii" class="on">ASCII</button><button type="button" data-m="dots">Dots</button></div><p class="hint">Move your cursor or finger over the portrait.</p></div></div></section>
 </div>
 <div class="pg" id="pg2"><header class="hero">
 <div class="stage" role="img" aria-label="Joey, a skeleton character whose eyes follow your cursor"><span data-nour></span></div>
 <h1>Heavy science, made <em>enjoyable.</em></h1>
-<p class="lead">Interactive pages, comics and apps from a Physical Therapy student at Benha University.</p>
+<p class="lead">I design and build interactive pages, study comics and quiz apps for people who have something heavy to explain.</p>
 </header>
 <main id="projects">
 <div class="grid">
@@ -390,7 +414,7 @@ body::after{will-change:transform}
 <div class="more"><div><div class="body">
 <p>A 15 slide interactive web page that teaches electromagnetic radiation and infrared therapy by letting you play with it.</p>
 <ul><li>Drag sliders and watch wavelength, frequency and photon energy change live</li><li>Lamp distance and angle calculator</li><li>Safety checklist</li><li>Quizzes to lock it in</li></ul>
-<p class="note">Presented at the 3rd Conference of the Basic Science Department, Faculty of Physical Therapy, Benha University, on 29 November 2026.</p>
+<p class="note">Presented at the 3rd Conference of the Basic Science Department on 29 November 2026.</p>
 <div class="links"><a class="btn p" data-electro target="_blank" rel="noopener">Live demo</a></div>
 </div></div></div></div></article>
 
@@ -401,7 +425,7 @@ body::after{will-change:transform}
 <div class="chips"><span>Comic</span><span>24 pages</span><span>Team of five</span></div>
 <div class="more"><div><div class="body">
 <p>A 24 page comic that explains the difference between ultrasound and shockwave therapy. The lesson runs as a story in a rehab center, with a one page comparison of the two devices.</p>
-<p>Made with my team of five under faculty supervision. The characters are based on the real team members.</p>
+<p>Made with a team of five. The characters are based on the real team members.</p>
 </div></div></div></div></article>
 
 <article class="card" data-say="تطبيق أندرويد للأسئلة بالعربي، فيه تصحيح تلقائي وأسئلة ترتيب.">
@@ -411,7 +435,7 @@ body::after{will-change:transform}
 <div class="chips"><span>Android</span><span>Flutter</span><span>Arabic</span></div>
 <div class="more"><div><div class="body">
 <p>An Arabic quiz app with several quizzes, automatic scoring, and ordering questions where the steps must be placed in sequence.</p>
-<p>Built with AI tools while I directed the design and tested the scoring. An Android version was built and deployed.</p>
+<p>I directed the design and tested the scoring. An Android version was built and deployed.</p>
 </div></div></div></div></article>
 
 <article class="card" data-say="عرض تفاعلي ثلاثي الأبعاد عن ليه العظام بتتكسر. اضغط على السهم وشوف العظمة بتتحرك.">
@@ -421,8 +445,8 @@ body::after{will-change:transform}
 <div class="chips"><span>Web</span><span>22 slides</span><span>3D</span></div>
 <div class="more"><div><div class="body">
 <p>A 22 slide interactive presentation for Biomechanics I. It covers bone structure, mechanical properties, stress and strain, types of loading, mechanisms of fracture and Wolff's law.</p>
-<ul><li>A 3D skeleton that moves and zooms to the part being explained</li><li>Cross-sections of long and flat bones</li><li>Arrow keys to move, P for auto-play, F for fullscreen</li></ul>
-<p class="note">Made with my group of seven, supervised by Dr. Sherine Omar.</p>
+<ul><li>A 3D skeleton that moves and zooms to the part being explained</li><li>Cross sections of long and flat bones</li><li>Arrow keys to move, P for autoplay, F for fullscreen</li></ul>
+<p class="note">Made with a group of seven.</p>
 <div class="links"><a class="btn p" href="https://joe-destructive.github.io/bone-biomechanics-3d/" target="_blank" rel="noopener">Live demo</a></div>
 </div></div></div></div></article>
 
@@ -433,14 +457,51 @@ body::after{will-change:transform}
 <div class="chips"><span>Web</span><span>QA project</span><span>Team of five</span></div>
 <div class="more"><div><div class="body">
 <p>An interactive presentation of our DEPI graduation project. We tested the Practice Software Testing web shop from the first click to the final checkout, and the deck charts the route on a sailing map.</p>
-<p class="note">Group 4 QA project, supervised by Dr. Hossam Khalifa. I lead the team of five.</p>
+<p class="note">Group 4 QA project. I led the team of five.</p>
 <div class="links"><a class="btn p" href="https://joe-destructive.github.io/DEPI_FinalProject_Presentation/" target="_blank" rel="noopener">Live demo</a></div>
 </div></div></div></div></article>
 </div>
+<section class="svc" id="svc">
+<div class="svch">
+<span class="tg">DESIGN WORK</span>
+<h2>Pages for clients</h2>
+<p class="big">One page, one job: the reader understands the thing, and knows how to reach you. I design it, write it and build it myself.</p>
+<p class="svcp">For teachers, course creators and small teams who have the content and no page for it. Every page below is live. Open one on your phone.</p>
+</div>
+<div class="svcg">
+<div class="svcs"><img src="img/svc-edu.jpg" alt="The top of this page: Joey the skeleton above the headline" width="640" height="400" loading="lazy" decoding="async"><b>This page</b><span>The portfolio you are reading, built the same way.</span></div>
+<a class="svcs" data-electro target="_blank" rel="noopener"><img src="img/svc-electro.jpg" alt="Electro lecture page: a wave graphic with live values" width="640" height="400" loading="lazy" decoding="async"><b>Electro</b><span>A physics lecture you can play with. Sliders, live values, 15 slides.</span></a>
+<a class="svcs" href="https://joe-destructive.github.io/bone-biomechanics-3d/" target="_blank" rel="noopener"><img src="img/svc-bone.jpg" alt="Bone Biomechanics: a 3D bone beside the slide text" width="640" height="400" loading="lazy" decoding="async"><b>Bone Biomechanics</b><span>A 3D bone that turns and zooms while the slide explains it.</span></a>
+<a class="svcs" href="https://joe-destructive.github.io/DEPI_FinalProject_Presentation/" target="_blank" rel="noopener"><img src="img/svc-depi.jpg" alt="Our Testing Voyage: the title card of the deck" width="640" height="400" loading="lazy" decoding="async"><b>Our Testing Voyage</b><span>Nine weeks of testing told as a voyage on a sailing map.</span></a>
+</div>
+<div class="svc2">
+<div>
+<h3>What every page has</h3>
+<ul class="svcl">
+<li>One line that says what the page is, before the scroll.</li>
+<li>Text sized to be read on a phone.</li>
+<li>One tap to reach you, with the message already written.</li>
+<li>Motion only where it explains something.</li>
+</ul>
+</div>
+<div>
+<h3>How it works</h3>
+<ol class="svcn">
+<li>You send the content and who will read it.</li>
+<li>I design and build it, then send a live link you can open on any phone.</li>
+<li>You mark what to change. It goes live when you are happy with it.</li>
+</ol>
+</div>
+</div>
+<div class="svcc">
+<a class="btn p" href="mailto:youssseframy52007@gmail.com?subject=A%20page%20for%20my%20content&amp;body=Hi%20Youssef%2C%0A%0AI%20have%20content%20that%20needs%20a%20page.%20Here%20is%20what%20it%20is%3A%0A%0A">Message me about a page</a>
+<p class="fine">One tap opens your mail app with a note ready. No form.</p>
+</div>
+</section>
 <section class="reader" id="echo"><div class="rh"><h2>Read ECHO</h2><span class="rn" id="rn"></span></div>
 <div class="rv"><button id="rp" aria-label="Previous page">&#8249;</button><div class="rw ld" id="rw"><img id="rimg" alt="ECHO comic page" width="951" height="1433"><span class="ldl" id="ldl" aria-live="polite">Loading page&hellip;</span></div><button id="rnx" aria-label="Next page">&#8250;</button></div>
 <div class="th" id="th"></div></section>
-<section class="also"><b>Also</b><span>Arabic educational presentation decks</span><a href="https://joe-destructive.github.io/Portfolio.github.io/" target="_blank" rel="noopener">My QA and engineering portfolio</a></section>
+<section class="also"><b>Also</b><span>Arabic educational presentation decks</span><a href="https://joe-destructive.github.io/Portfolio.github.io/" target="_blank" rel="noopener">Portfolio 1: my QA and engineering work</a></section>
 </main>
 </div>
 <div class="pg" id="pg3"><section class="ct ct2">
@@ -868,4 +929,5 @@ if(mc){
   mc.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();if(window.__skelGag)window.__skelGag()}})
 }
 })();
-</script></body></html>
+</script><script>(function(){var a=document.getElementById('nvs');if(!a)return;a.addEventListener('click',function(e){e.preventDefault();var w=document.querySelector('.lk a[data-go="1"]');if(w)w.click();setTimeout(function(){var s=document.getElementById('svc');if(s)s.scrollIntoView({behavior:'smooth',block:'start'})},80)})})();</script>
+</body></html>
